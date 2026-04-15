@@ -1,0 +1,42 @@
+{
+  "name": "solo-dev-guardrails",
+  "version": "0.1.0",
+  "description": "個人開発向けに、設計・実装・品質・セキュリティの暴走を防ぐためのガードレール集",
+  "author": {
+    "name": "you0222",
+    "email": "youtu0222@gmail.com"
+  },
+  "homepage": "https://github.com/you0222/solo-dev-guardrails",
+  "repository": "https://github.com/you0222/solo-dev-guardrails",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "plugin",
+    "skills",
+    "guardrails",
+    "security",
+    "solo-development"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Solo Dev Guardrails",
+    "shortDescription": "個人開発向けの設計・実装ガードレール集",
+    "longDescription": "個人開発で設計、実装、品質、セキュリティの判断が暴走しないようにするための Codex スキル集です。",
+    "developerName": "you0222",
+    "category": "Productivity",
+    "capabilities": [
+      "Skills"
+    ],
+    "websiteURL": "https://github.com/you0222/solo-dev-guardrails",
+    "privacyPolicyURL": "https://github.com/you0222/solo-dev-guardrails",
+    "termsOfServiceURL": "https://github.com/you0222/solo-dev-guardrails",
+    "defaultPrompt": [
+      "この変更の設計リスクをレビューして",
+      "この実装方針を安全性重視で見直して",
+      "公開前にセキュリティ観点で確認して"
+    ],
+    "brandColor": "#2563EB",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

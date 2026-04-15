@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Solo Dev Guardrails Icon</title>
+  <desc id="desc">A blue shield with guardrails representing safer solo development.</desc>
+  <defs>
+    <linearGradient id="bg" x1="32" y1="24" x2="224" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="58" y1="92" x2="198" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#BFDBFE"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" width="216" height="216" rx="52" fill="url(#bg)"/>
+  <path d="M128 48c26 18 55 25 80 28v48c0 51-30 83-80 105-50-22-80-54-80-105V76c25-3 54-10 80-28Z" fill="#0B1220" stroke="#93C5FD" stroke-width="8"/>
+  <path d="M80 86h96" stroke="url(#rail)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M72 112h112" stroke="url(#rail)" stroke-width="10" stroke-linecap="round" opacity="0.92"/>
+  <path d="M88 138h80" stroke="url(#rail)" stroke-width="10" stroke-linecap="round" opacity="0.84"/>
+  <path d="M102 168h52" stroke="#60A5FA" stroke-width="12" stroke-linecap="round"/>
+</svg>
