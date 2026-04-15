@@ -23,6 +23,57 @@ solo-dev-guardrails は、以下を前提にした開発支援フレームワー
 
 ---
 
+## インストール方法
+
+Codex から marketplace 経由で使う場合は、ローカル plugin として配置します。
+
+### 1. plugin をローカルに clone する
+
+```bash
+mkdir -p ~/plugins
+git clone https://github.com/you0222/solo-dev-guardrails.git ~/plugins/solo-dev-guardrails
+```
+
+### 2. marketplace 設定を作成する
+
+`~/.agents/plugins/marketplace.json` を作成し、以下を書きます。
+
+```json
+{
+  "name": "local-marketplace",
+  "interface": {
+    "displayName": "Local Plugins"
+  },
+  "plugins": [
+    {
+      "name": "solo-dev-guardrails",
+      "source": {
+        "source": "local",
+        "path": "./plugins/solo-dev-guardrails"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
+```
+
+### 3. Codex から plugin を有効化する
+
+Codex で marketplace を開き、`Solo Dev Guardrails` をインストールしてください。
+
+### 更新方法
+
+```bash
+cd ~/plugins/solo-dev-guardrails
+git pull
+```
+
+---
+
 ## 含まれる Skill
 
 ### 設計・実装・品質
@@ -97,4 +148,3 @@ Skill の使い分け基準は
 - 個人利用前提
 - OSS / private は用途に応じて選択
 - 利用者・規模・金額が変わった場合は再レビュー推奨
-``
